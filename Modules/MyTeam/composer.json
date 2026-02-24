@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/myteams",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\MyTeams\\": "app/",
+            "Modules\\MyTeams\\Database\\Factories\\": "database/factories/",
+            "Modules\\MyTeams\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\MyTeams\\Tests\\": "tests/"
+        }
+    }
+}

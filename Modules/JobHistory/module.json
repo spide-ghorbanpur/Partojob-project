@@ -1,0 +1,11 @@
+{
+    "name": "JobHistory",
+    "alias": "jobhistory",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\JobHistory\\Providers\\JobHistoryServiceProvider"
+    ],
+    "files": []
+}

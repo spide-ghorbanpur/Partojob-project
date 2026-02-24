@@ -1,0 +1,11 @@
+{
+    "name": "AppStartup",
+    "alias": "appstartup",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\AppStartup\\Providers\\AppStartupServiceProvider"
+    ],
+    "files": []
+}

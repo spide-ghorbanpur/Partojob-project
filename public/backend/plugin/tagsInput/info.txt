@@ -1,0 +1,7 @@
+    <div class="form-group">
+            <label for="first-name-vertical">کلمات کلیدی  </label>
+            <div class="form-group">
+                <input type="text" class="form-control tags" name="tags"/>
+            </div>
+
+        </div>

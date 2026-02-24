@@ -1,0 +1,12 @@
+{
+    "name": "RatingSystem",
+    "alias": "ratingsystem",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\RatingSystem\\Providers\\RatingSystemServiceProvider",
+        "Modules\\RatingSystem\\Providers\\RatingSystemResourceProvider"
+    ],
+    "files": []
+}

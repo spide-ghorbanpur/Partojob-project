@@ -1,0 +1,12 @@
+   https://github.com/Mds92/MD.BootstrapPersianDateTimePicker
+
+
+    <div class="col-md-6">
+         <div class="input-group">
+             <div class="input-group-prepend">
+                 <span class="input-group-text cursor-pointer" id="dateTime1">انتخاب</span>
+             </div>
+             <input onfocus="$('#dateTime1').trigger( 'click' )" type="text" id="inputDateTime1" class="form-control ltr" placeholder="To Date" aria-label="dateTime1"
+                    aria-describedby="dateTime1">
+         </div>
+     </div>

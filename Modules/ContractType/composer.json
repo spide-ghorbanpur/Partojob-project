@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/contracttype",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\ContractType\\": "app/",
+            "Modules\\ContractType\\Database\\Factories\\": "database/factories/",
+            "Modules\\ContractType\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\ContractType\\Tests\\": "tests/"
+        }
+    }
+}

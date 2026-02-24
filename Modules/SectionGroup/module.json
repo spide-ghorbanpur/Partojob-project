@@ -1,0 +1,11 @@
+{
+    "name": "SectionGroup",
+    "alias": "sectiongroup",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\SectionGroup\\Providers\\SectionGroupServiceProvider"
+    ],
+    "files": []
+}

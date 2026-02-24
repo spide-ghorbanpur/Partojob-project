@@ -1,0 +1,12 @@
+{
+    "name": "WebPages",
+    "alias": "webpages",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\WebPages\\Providers\\WebPagesProvider",
+        "Modules\\WebPages\\Providers\\WebPagesServiceProvider"
+    ],
+    "files": []
+}

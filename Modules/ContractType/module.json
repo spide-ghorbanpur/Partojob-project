@@ -1,0 +1,11 @@
+{
+    "name": "ContractType",
+    "alias": "contracttype",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\ContractType\\Providers\\ContractTypeServiceProvider"
+    ],
+    "files": []
+}

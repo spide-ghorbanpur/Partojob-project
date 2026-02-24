@@ -1,0 +1,78 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Full featured example</title>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<!-- TinyMCE -->
+<script type="text/javascript" src="tinymce.min.js"></script>
+<!-- <script type="text/javascript" src="/powerpaste2/dist/powerpaste/plugin.js"></script> -->
+<script type="text/javascript">
+      tinymce.init({ selector:'.tinymc',
+
+           font_defaultLabel: 'Tahoma',
+           plugins: [
+               "advlist autolink autosave link image lists charmap print preview hr anchor pagebreak spellchecker",
+               "searchreplace wordcount visualblocks visualchars code fullscreen insertdatetime media nonbreaking",
+               "table "
+           ],
+
+           toolbar1: "bold italic underline strikethrough | alignleft aligncenter alignright alignjustify | styleselect formatselect fontselect fontsizeselect",
+           toolbar2: "table | bullist numlist | outdent indent blockquote | undo redo | link unlink anchor image media code ",
+
+
+           menubar: false,
+           toolbar_items_size: 'small',
+
+           style_formats: [{
+               title: 'Bold text',
+               inline: 'b'
+           }, {
+               title: 'Red text',
+               inline: 'span',
+               styles: {
+                   color: '#ff0000'
+               }
+           }, {
+               title: 'Red header',
+               block: 'h1',
+               styles: {
+                   color: '#ff0000'
+               }
+           }, {
+               title: 'Example 1',
+               inline: 'span',
+               classes: 'example1'
+           }, {
+               title: 'Example 2',
+               inline: 'span',
+               classes: 'example2'
+           }, {
+               title: 'Table styles'
+           }, {
+               title: 'Table row 1',
+               selector: 'tr',
+               classes: 'tablerow1'
+           }],
+           directionality : 'rtl'
+       });
+</script>
+<!-- /TinyMCE -->
+
+</head>
+<body role="application">
+
+<form method="post" action="http://tinymce.moxiecode.com/dump.php?example=true">
+
+	                                     <textarea class="tinymc" type="text" id="content_news" name="content_news" rows="5"></textarea>
+
+
+
+</form>
+
+<script type="text/javascript">
+if (document.location.protocol == 'file:') {
+	alert("The examples might not work properly on the local file system due to security settings in your browser. Please use a real webserver.");
+}
+</script>
+</body>
+</html>

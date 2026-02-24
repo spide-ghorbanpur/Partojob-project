@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/jobhistory",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\JobHistory\\": "app/",
+            "Modules\\JobHistory\\Database\\Factories\\": "database/factories/",
+            "Modules\\JobHistory\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\JobHistory\\Tests\\": "tests/"
+        }
+    }
+}

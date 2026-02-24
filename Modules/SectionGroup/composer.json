@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/sectiongroup",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\SectionGroup\\": "app/",
+            "Modules\\SectionGroup\\Database\\Factories\\": "database/factories/",
+            "Modules\\SectionGroup\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\SectionGroup\\Tests\\": "tests/"
+        }
+    }
+}

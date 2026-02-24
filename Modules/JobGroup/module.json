@@ -1,0 +1,11 @@
+{
+    "name": "JobGroup",
+    "alias": "jobgroup",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\JobGroup\\Providers\\JobGroupServiceProvider"
+    ],
+    "files": []
+}

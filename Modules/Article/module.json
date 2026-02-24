@@ -1,0 +1,14 @@
+{
+    "name": "Article",
+    "alias": "article",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Article\\Providers\\ArticleServiceProvider",
+        "Modules\\Article\\Providers\\Article\\ArticleProvider",
+        "Modules\\Article\\Providers\\Category\\ArticleCategoryProvider",
+        "Modules\\Article\\Providers\\Comments\\CommentsProvider"
+    ],
+    "files": []
+}

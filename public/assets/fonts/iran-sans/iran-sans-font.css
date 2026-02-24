@@ -1,0 +1,72 @@
+@font-face {
+  font-family: Dana;
+  font-weight: 300;
+  src: url("../../fonts/dana/font-file/dana-light.woff2");
+}
+@font-face {
+  font-family: Dana;
+  font-weight: 400;
+  src: url("../../fonts/dana/font-file/dana-regular.woff2");
+}
+@font-face {
+  font-family: Dana;
+  font-weight: 500;
+  src: url("../../fonts/dana/font-file/dana-medium.woff2");
+}
+@font-face {
+  font-family: Dana;
+  font-weight: 600;
+  src: url("../../fonts/dana/font-file/dana-demibold.woff2");
+}
+@font-face {
+  font-family: Dana;
+  font-weight: 700;
+  src: url("../../fonts/dana/font-file/dana-bold.woff2");
+}
+@font-face {
+  font-family: Dana;
+  font-weight: 800;
+  src: url("../../fonts/dana/font-file/dana-extrabold.woff2");
+}
+@font-face {
+  font-family: Dana;
+  font-weight: 900;
+  src: url("../../fonts/dana/font-file/dana-ultrabold.woff2");
+}
+@font-face {
+  font-family: DanaNum;
+  font-weight: 300;
+  src: url("../../fonts/dana/font-file/dana-fanum-light.woff2");
+}
+@font-face {
+  font-family: DanaNum;
+  font-weight: 400;
+  src: url("../../fonts/dana/font-file/dana-fanum-regular.woff2");
+}
+@font-face {
+  font-family: DanaNum;
+  font-weight: 500;
+  src: url("../../fonts/dana/font-file/dana-fanum-medium.woff2");
+}
+@font-face {
+  font-family: DanaNum;
+  font-weight: 600;
+  src: url("../../fonts/dana/font-file/dana-fanum-demibold.woff2");
+}
+@font-face {
+  font-family: DanaNum;
+  font-weight: 700;
+  src: url("../../fonts/dana/font-file/dana-fanum-bold.woff2");
+}
+@font-face {
+  font-family: DanaNum;
+  font-weight: 800;
+  src: url("../../fonts/dana/font-file/dana-fanum-extrabold.woff2");
+}
+@font-face {
+  font-family: DanaNum;
+  font-weight: 900;
+  src: url("../../fonts/dana/font-file/dana-fanum-ultrabold.woff2");
+}
+
+/*# sourceMappingURL=iran-sans-font.css.map */

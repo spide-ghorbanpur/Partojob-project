@@ -1,0 +1,80 @@
+      <div class="container">
+                        <div class="imageBox">
+                            <div class="thumbBox"></div>
+                            <div class="spinner" style="display: none">Loading...</div>
+                        </div>
+                        <div class="action">
+                            <input type="file" id="file" style="float:left; width: 250px">
+                            <input type="button" id="btnCrop" value="Crop" style="float: right">
+                            <input type="button" id="btnZoomIn" value="+" style="float: right">
+                            <input type="button" id="btnZoomOut" value="-" style="float: right">
+                        </div>
+                        <div class="cropped">
+                        </div>
+                    </div>
+
+
+
+                      if($('.frmAjax').find('input[name=image]').val()!= undefined && $('.frmAjax').find('input[name=image]').val()!= '')
+                           {
+                               var blob = dataURItoBlob( $('.frmAjax').find('input[name=image]').val());
+                               formData.append("image", blob);
+                           }
+
+
+                            function dataURItoBlob(dataURI) {
+                                   // convert base64 to raw binary data held in a string
+                                   // doesn't handle URLEncoded DataURIs - see SO answer #6850276 for code that does this
+                                   var byteString = atob(dataURI.split(',')[1]);
+
+                                   // separate out the mime component
+                                   var mimeString = dataURI.split(',')[0].split(':')[1].split(';')[0]
+
+                                   // write the bytes of the string to an ArrayBuffer
+                                   var ab = new ArrayBuffer(byteString.length);
+
+                                   // create a view into the buffer
+                                   var ia = new Uint8Array(ab);
+
+                                   // set the bytes of the buffer to the correct values
+                                   for (var i = 0; i < byteString.length; i++) {
+                                       ia[i] = byteString.charCodeAt(i);
+                                   }
+
+                                   // write the ArrayBuffer to a blob, and you're done
+                                   var blob = new Blob([ab], {type: mimeString});
+                                   return  new File([blob], "image.png", {type:"image/png"});
+
+                               }
+
+
+    <script type="text/javascript">
+        $(window).load(function() {
+            var options =
+                {
+                    thumbBox: '.thumbBox',
+                    spinner: '.spinner',
+                    imgSrc: 'avatar.png'
+                }
+            var cropper = $('.imageBox').cropbox(options);
+            $('#file').on('change', function(){
+                var reader = new FileReader();
+                reader.onload = function(e) {
+                    options.imgSrc = e.target.result;
+                    cropper = $('.imageBox').cropbox(options);
+                }
+                reader.readAsDataURL(this.files[0]);
+                this.files = [];
+            })
+            $('#btnCrop').on('click', function(){
+                var img = cropper.getDataURL();
+                $('.cropped').append('<input type="text"  name="image" value="'+img+'">');
+            })
+            $('#btnZoomIn').on('click', function(){
+                cropper.zoomIn();
+            })
+            $('#btnZoomOut').on('click', function(){
+                cropper.zoomOut();
+            })
+        });
+    </script>

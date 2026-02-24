@@ -1,0 +1,8 @@
+<fieldset class="form-group">
+    <label for="basicInputFile"> انتخاب تصاویر:    </label>
+    <div class="custom-file UploadImages">
+        <input name="gallery[]" multiple id="files" type="file" class="custom-file-input"  >
+        <label class="custom-file-label" for="files">انتخاب فایل</label>
+        <div id="previewFiles"></div>
+    </div>
+</fieldset>

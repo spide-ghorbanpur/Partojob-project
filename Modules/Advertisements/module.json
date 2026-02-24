@@ -1,0 +1,12 @@
+{
+    "name": "Advertisements",
+    "alias": "advertisements",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Advertisements\\Providers\\Advertisements\\AdvertisementsProvider",
+        "Modules\\Advertisements\\Providers\\AdvertisementsServiceProvider"
+    ],
+    "files": []
+}

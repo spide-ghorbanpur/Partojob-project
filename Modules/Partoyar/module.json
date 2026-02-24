@@ -1,0 +1,11 @@
+{
+    "name": "Partoyar",
+    "alias": "partoyar",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Partoyar\\Providers\\PartoyarServiceProvider"
+    ],
+    "files": []
+}

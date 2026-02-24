@@ -1,0 +1,11 @@
+{
+    "name": "MyTeams",
+    "alias": "myteams",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\MyTeams\\Providers\\MyTeamsServiceProvider"
+    ],
+    "files": []
+}

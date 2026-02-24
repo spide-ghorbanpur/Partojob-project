@@ -1,0 +1,26 @@
+input[type="file"] {
+    display: block;
+}
+.UploadImages .imageThumb {
+    border: 2px solid #eee;
+    padding: 1px;
+    cursor: pointer;
+    width: 100px;
+    height: 100px;
+    border-radius: 5px;
+}
+.pip {
+    display: inline-block;
+    margin: 10px ;
+    position: relative;
+}
+.pip .remove {
+    position: absolute;
+    left: 2px;
+    top: 2px;
+    color: red;
+    cursor: pointer;
+}
+.UploadImages .remove:hover {
+
+}

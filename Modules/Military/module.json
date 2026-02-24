@@ -1,0 +1,11 @@
+{
+    "name": "Military",
+    "alias": "military",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Military\\Providers\\MilitaryServiceProvider"
+    ],
+    "files": []
+}

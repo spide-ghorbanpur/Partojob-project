@@ -1,0 +1,202 @@
+.filterMain
+{
+    padding: 5px;
+    border: 1px solid;
+    border-radius: 5px;
+    background: #fdfdfd75;
+    border-color: #e8e8e8;
+}
+.checkBoxT
+{
+    position: relative;
+
+    height: 30px;
+    padding: 0px 3px;
+    text-align: right;
+}
+.checkBoxT span
+{
+    position: relative;
+    top: 3px;
+    margin-right: 5px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.toggle-control {
+    float: right;
+    width: 55px;
+    height: 20px;
+    position: relative;
+    top: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+.toggle-control input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+.toggle-control input:checked ~ .control {
+    background-color: dodgerblue;
+}
+.toggle-control input:checked ~ .control:after {
+    left: 17px;
+}
+.toggle-control .control {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 35px;
+    border-radius: 25px;
+    background-color: darkgray;
+    transition: background-color 0.15s ease-in;
+}
+.toggle-control .control:after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width: 15px;
+    height: 15px;
+    border-radius: 25px;
+    background: white;
+    transition: left 0.15s ease-in;
+}
+
+.item
+{
+    height: 150px;
+    overflow: hidden;
+    padding: 10px 0px;
+    width: 100%;
+}
+.item img
+{
+    height: 150px;
+    width: 200px;
+    overflow: hidden;
+}
+.item .single-testimonial-construct {
+    background: #f3f3f3;
+    direction: rtl;
+    overflow: hidden;
+    height: 100vh;
+    position: relative;
+    width: 100%;
+
+
+}
+.item .single-testimonial-construct h3 {
+    font-size: 12px;
+    line-height: 20px;
+    color: #fff;
+    text-transform: uppercase;
+    background: #3a8fdf;
+    display: inline-block;
+    padding: 0 2px;
+    margin: 0;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    margin-bottom: 13px;
+    position: relative;
+    margin-top: 5px;
+    width: 100px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    text-align: center !important;
+}
+.item .single-testimonial-construct p {
+    font-size: 12px;
+    color: #484848;
+    margin: 0;
+
+}
+.item .single-testimonial-construct section {
+    font-size: 13px;
+    display: block;
+
+}
+.item .single-testimonial-construct .content {
+    padding-top: 35px;
+    padding-right: 10px;
+    padding-left: 10px;
+    display: table-cell;
+    padding-bottom: 10px;
+    text-align: right;
+}
+.item .single-testimonial-construct .img-holder {
+    display: table-cell;
+    width: 150px;
+}
+.item .single-testimonial-construct .img-holder:before {
+    background: #EDB005;
+}
+.item .single-testimonial-construct .img-holder img {
+
+    width: 100%;
+    transition: all .3s ease;
+}
+.item .single-testimonial-construct:hover .img-holder img {
+    opacity: .45;
+}
+.item .single-testimonial-construct:hover .img-holder:before,
+.item .single-testimonial-construct:active .img-holder:before,
+.item .single-testimonial-construct:focus .img-holder:before {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+}
+@media only screen and (max-width: 600px) {
+    .item .single-testimonial-construct p {
+        font-size: 10px;
+    }
+    .item .single-testimonial-construct section {
+        font-size: 11px;
+
+    }
+    .item .single-testimonial-construct .img-holder {
+        width: 100px;
+    }
+
+    .item
+    {
+        height: 100px;
+    }
+    .item img
+    {
+        height: 100px;
+    }
+    .item .single-testimonial-construct h3 {
+        font-size: 10px;
+        line-height: 15px;
+        color: #fff;
+        text-transform: uppercase;
+        background: #3a8fdf;
+        display: inline-block;
+        padding: 0 2px;
+        margin: 0;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        margin-top: 0px;
+        margin-bottom: 13px;
+        position: relative;
+        margin-top: 5px;
+        width: 70px;
+        position: absolute;
+        left: 0px;
+        top: 0px;
+        text-align: center !important;
+    }
+    .item .single-testimonial-construct .content {
+        padding-top: 25px;
+    }
+}

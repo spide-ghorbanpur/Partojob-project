@@ -1,0 +1,12 @@
+{
+    "name": "StatisticsCenter",
+    "alias": "statisticscenter",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\StatisticsCenter\\Providers\\StatisticsCenterServiceProvider",
+        "Modules\\StatisticsCenter\\Providers\\StatisticsCenterResourcesProvider"
+    ],
+    "files": []
+}

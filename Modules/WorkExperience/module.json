@@ -1,0 +1,11 @@
+{
+    "name": "WorkExperience",
+    "alias": "workexperience",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\WorkExperience\\Providers\\WorkExperienceServiceProvider"
+    ],
+    "files": []
+}

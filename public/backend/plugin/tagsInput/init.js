@@ -1,0 +1,3 @@
+$('.tags').amsifySuggestags({
+    type : 'amsify'
+});

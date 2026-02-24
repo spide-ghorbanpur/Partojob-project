@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/ratingsystem",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\RatingSystem\\": "app/",
+            "Modules\\RatingSystem\\Database\\Factories\\": "database/factories/",
+            "Modules\\RatingSystem\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\RatingSystem\\Tests\\": "tests/"
+        }
+    }
+}
